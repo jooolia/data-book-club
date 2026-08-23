@@ -62,7 +62,7 @@ https://jooolia.github.io/data-book-club/
 
 ## Buttondown email
 
-**Subject:** Session 1 is confirmed - 16 September, Morges
+**Subject:** Session 1 16.09.2026 location confirmed - Central Station, Morges
 
 Hi,
 
@@ -71,7 +71,7 @@ The first Data Book Club session is confirmed.
 Book: The Age of Extraction - Tim Wu
 Date: Wednesday 16 September 2026, 19:30
 Location: Central Station, Promenade de Castellane 13, 1110 Morges
-(right across from the train station)
+(right across from the train station - https://www.centralstationmorges.ch/)
 
 Tim Wu's argument is that the defining economic story of our era isn't
 innovation, it's extraction: platforms and middlemen positioning themselves
