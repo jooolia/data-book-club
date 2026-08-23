@@ -12,7 +12,7 @@ The next Data Book Club session is confirmed.
 
 [One or two sentences about the book — what it's about, why it's worth discussing.]
 
-**To join:** [Google Form link]
+**To join:** nothing to sign up for — just turn up.
 **Add to calendar:** [Google Calendar link — ask Claude to generate this from the date/time/location]
 
 No pressure to have read every page — come with whatever you got.
