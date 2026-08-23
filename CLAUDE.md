@@ -12,7 +12,7 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - Weeknight evening sessions
 - Small group: 6–8 to start
 - No commitment required, join any session
-- Venue: Central Station Morges (visited, confirmed good vibe)
+- Venue: Central Station Morges, Promenade de Castellane 13, 1110 Morges (visited; two tables reserved for session 1)
 - Language: English
 - Communication: email list for members
 - **Session dates (provisional), 19:30, Central Station Morges:**
@@ -37,7 +37,7 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - *The Intelligence Trap* — David Robson
 
 ## Things to do
-- [x] Visit Central Station in person — confirmed good vibe, still need to ask about regular table booking
+- [x] Visit Central Station in person — confirmed good vibe; two tables reserved for session 1
 - [ ] Draft the pitch/invite message
 - [ ] Identify first 3 people to invite
 - [ ] Pick first book and first date (these two decisions make it real)
