@@ -73,11 +73,6 @@ Date: Wednesday 16 September 2026, 19:30
 Location: Central Station, Promenade de Castellane 13, 1110 Morges
 (right across from the train station - https://www.centralstationmorges.ch/)
 
-Tim Wu's argument is that the defining economic story of our era isn't
-innovation, it's extraction: platforms and middlemen positioning themselves
-between us and everything we want, then taking a cut. It's a book with opinions
-in it, which is what makes it worth an evening of talking about.
-
 There's still plenty of time to get hold of the book before mid-September, and
 no pressure to have finished every chapter - come with whatever you got.
 
