@@ -60,6 +60,27 @@ https://jooolia.github.io/data-book-club/
 
 ---
 
+## LinkedIn repost - commentary only
+
+Repost of the original announcement, so the date, venue, book and link are
+already visible underneath. This is just the note on top: the nerves, then the
+ask. Two or three lines, no details.
+
+---
+
+I'll be honest, I'm nervous about this one. Two tables are reserved, a few people
+kind people have said they're coming, and now I just have to find out what happens when you
+actually start the thing.
+
+There's room for more. If you're interested in data, tech and AI and you'd like an
+evening of real conversation about it, come along. 👇
+
+---
+
+Optional opener if posting closer to the date: "Three weeks to go." / "Next week."
+
+---
+
 ## Buttondown email
 
 **Subject:** Session 1 16.09.2026 location confirmed - Central Station, Morges
@@ -90,17 +111,28 @@ You're receiving this because you subscribed at https://jooolia.github.io/data-b
 
 ## WhatsApp message
 
-📚 Data Book Club - first session is confirmed!
+For posting in groups (not direct sends - for those, see
+`invite-founding.md`, Version 1). Goal is subscribers as much as attendance,
+so the landing page link does the work.
 
+---
+
+Hi all, hope it's ok to share this here 📚
+
+I'm starting a book club in Morges for people interested in data, tech, and AI.
+It's called Data Book Club - one book every two months, an evening, good
+conversation. Accessible but rigorous, not textbooks. In English.
+
+First session:
 Wednesday 16 September, 19:30
-Central Station, Morges (Promenade de Castellane 13, right across from the station)
+Central Station, Morges (right across from the station)
 Book: The Age of Extraction by Tim Wu
 
-A small group for people interested in data, tech, and AI, reading books on
-those topics. No pressure to have finished every chapter - come with whatever
-you got. Still plenty of time to get hold of the book before mid-September.
+No sign-up and no commitment - turn up if it sounds like your kind of evening,
+and there's still plenty of time to get hold of the book. No pressure to have
+finished every chapter either.
 
-We'll be the two tables with copies of the book out on them.
-More info: https://jooolia.github.io/data-book-club/
+If you'd like to hear about this one and the sessions after it, there's a
+mailing list here: https://jooolia.github.io/data-book-club/
 
-Bring someone who'd enjoy it 🙂
+Happy for you to pass it on to anyone in the Lausanne-Geneva area who'd enjoy it.

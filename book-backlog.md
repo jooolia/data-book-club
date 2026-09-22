@@ -2,6 +2,13 @@
 
 Ideas for future sessions — bring to the group if no one has a suggestion.
 
+## Chosen
+- *Data Inspired* — Sebastian Wernicke. Session 2, 25 November 2026. https://www.datainspired.org/
+
+## Runners-up from session 1
+- *The Alignment Problem* — Brian Christian
+- *Data Empire: The Power of Information to Organize, Control, and Dominate* — Roopika Risam
+
 ## Shortlist
 - *Invisible Women* — Caroline Criado Perez. Data bias against women, personally relevant, very discussable.
 - *Weapons of Math Destruction* — Cathy O'Neil. Algorithms causing harm, clear argument, accessible.

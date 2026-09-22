@@ -1,18 +1,21 @@
 # Session checklist
 
 > **Channel split:**
-> - **Buttondown** — operational, for subscribers: full details, RSVP link, calendar link, discussion recap
-> - **LinkedIn** — public-facing, for discovery: short teasers that point to the landing page, no RSVP link. Always end with a subscribe CTA.
+> - **Buttondown** — operational, for subscribers: full details, calendar link, discussion recap
+> - **LinkedIn** — public-facing, for discovery: short teasers that point to the landing page. Always end with a subscribe CTA.
+> - **WhatsApp groups** — discovery: introduce the club, then point at the mailing list. Works well (6 subscribers from one post, Aug 2026).
 
 ## When a date is confirmed
 - [ ] Add date to `sessions.md`
-- [ ] Create a Google Form for RSVPs (name + email, one question: "are you coming?")
 - [ ] Ask Claude to draft announcement email — provide date, time, venue, and Claude will generate the add-to-calendar link (Google Calendar URL, no public calendar needed)
-- [ ] Send announcement in Buttondown (~3 weeks before, includes RSVP link and calendar link)
-- [ ] Note: Buttondown automations require a paid plan. Instead, a few days before the session, manually resend the announcement to new subscribers who joined after the first send (filter by join date in Buttondown).
-- [ ] Schedule reminder email — 3–4 days before (includes RSVP link again)
+- [ ] Send announcement in Buttondown (~3 weeks before, includes calendar link)
+- [ ] Note: Buttondown automations require a paid plan, so the welcome email does NOT go out on its own. After any burst of new subscribers, manually send them the welcome + current announcement (filter by join date in Buttondown).
+- [ ] Schedule reminder emails — copy in `templates/session-<n>-reminders.md`, scheduled with
+      `scripts/buttondown_reminders.py` (show → draft → test → schedule). One 4 days before,
+      one the evening before.
 - [ ] Update landing page with date (ask Claude, then push to GitHub)
-- [ ] Post on LinkedIn Page — short teaser: book title, rough date, one sentence on why it's worth reading. Link to landing page, not RSVP form. ("We're reading X next month in Morges — subscribe to join →")
+- [ ] Post on LinkedIn Page — short teaser: book title, rough date, one sentence on why it's worth reading. Link to landing page. ("We're reading X next month in Morges — subscribe to join →")
+- [ ] Post in relevant WhatsApp groups — introduce the club first, then the mailing list link; stagger across groups over a few days
 
 ## At the session
 - [ ] Bring book suggestions for next session

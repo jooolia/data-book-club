@@ -15,10 +15,10 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - Venue: Central Station Morges, Promenade de Castellane 13, 1110 Morges (visited; two tables reserved for session 1)
 - Language: English
 - Communication: email list for members
-- **Session dates (provisional), 19:30, Central Station Morges:**
-  - Session 1: Wednesday 16 September 2026 — *The Age of Extraction*
-  - Session 2: Wednesday 18 November 2026 — book TBD
-  - Session 3: Wednesday 14 January 2027 — book TBD
+- **Session dates, 19:30, Central Station Morges:**
+  - Session 1: Wednesday 16 September 2026 — *The Age of Extraction* (held, 5 people, 3.5/5)
+  - Session 2: Wednesday 25 November 2026 — *Data Inspired*, Sebastian Wernicke (moved from 18 Nov, agreed at session 1)
+  - Session 3: January 2027 — date and book TBD (the old "Wednesday 14 January 2027" is a Thursday)
 
 ## What's still open
 - [x] **Club name** — Data Book Club
@@ -29,7 +29,7 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - [ ] Whether to record sessions
 
 ## Book shortlist
-- *The Age of Extraction* — ⭐ leading candidate
+- *The Age of Extraction* — read at session 1
 - *Invisible Women* — Caroline Criado Perez
 - *Weapons of Math Destruction* — Cathy O'Neil
 - *Noise* — Kahneman et al
@@ -38,14 +38,18 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 
 ## Things to do
 - [x] Visit Central Station in person — confirmed good vibe; two tables reserved for session 1
-- [ ] Draft the pitch/invite message
-- [ ] Identify first 3 people to invite
-- [ ] Pick first book and first date (these two decisions make it real)
-- [ ] Build email list
-- [ ] Push this repo to GitHub and enable GitHub Pages
+- [x] Draft the pitch/invite message
+- [x] Identify first 3 people to invite
+- [x] Pick first book and first date (these two decisions make it real)
+- [x] Build email list
+- [ ] Confirm the January 2027 date
+- [ ] Send session 1 recap + session 2 announcement (`templates/session-1-recap.md`)
+- [ ] Schedule session 2 reminder emails with `scripts/buttondown_reminders.py`
+- [x] Push this repo to GitHub and enable GitHub Pages — https://jooolia.github.io/data-book-club/
 - [x] Create LinkedIn Page (organization page) for the club — https://www.linkedin.com/company/data-book-club/
 
 ## Files
+- `sessions.md` — session log, upcoming and past
 - `index.html` — landing page (publish via GitHub Pages)
 - `CLAUDE.md` — this file, project context for Claude
 
