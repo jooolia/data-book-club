@@ -60,17 +60,8 @@ chapter, just turn up.
 See you in November,
 Julia
 
----
-You're receiving this because you subscribed at https://jooolia.github.io/data-book-club/ — unsubscribe anytime.
-
----
 
 ## LinkedIn post 1 — the recap
-
-Post first. This is the half with the hook: the verdict and the bit about
-debating ideas.
-
----
 
 A quick recap of our first Data Book Club evening, and a thank you to everyone
 who came.
@@ -98,11 +89,6 @@ updates: https://jooolia.github.io/data-book-club/
 
 ## LinkedIn post 2 — the next book
 
-Post a day or two later, so it stands on its own for people who missed the
-recap. This one carries the date, the book and the CTA.
-
----
-
 The Data Book Club meets again on Wednesday 25 November, 19:30, at Central
 Station Morges.
 
@@ -122,4 +108,4 @@ the tables with copies of the book out on them.
 If this sounds of interest, please feel free to join the mailing list to get
 updates: https://jooolia.github.io/data-book-club/
 
-#DataBookClub #Morges
+#DataBookClub #Morges #Tech #Data
