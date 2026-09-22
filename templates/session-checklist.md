@@ -22,6 +22,11 @@
 - [ ] Vote or agree on next book and next date before leaving
 
 ## After the session
+- [ ] **Write down where the room actually split** — the specific disagreement,
+      not just "views differed", plus one concrete idea from the book that stuck.
+      Do this the same evening while it's fresh. This is the difference between a
+      recap that reports and a recap people reply to; session 1's recap had to go
+      out without it.
 - [ ] Brief Claude on what was discussed → Claude writes post-session email
 - [ ] Schedule post-session email in Buttondown (rich recap: highlights, themes, what divided the room)
 - [ ] Update `sessions.md` with notes and next date

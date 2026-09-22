@@ -18,7 +18,8 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - **Session dates, 19:30, Central Station Morges:**
   - Session 1: Wednesday 16 September 2026 — *The Age of Extraction* (held, 5 people, 3.5/5)
   - Session 2: Wednesday 25 November 2026 — *Data Inspired*, Sebastian Wernicke (moved from 18 Nov, agreed at session 1)
-  - Session 3: January 2027 — date and book TBD (the old "Wednesday 14 January 2027" is a Thursday)
+  - Session 3: January 2027 — date and book decided at session 2 in November
+    (the old "Wednesday 14 January 2027" is a Thursday; 13 January is the Wednesday)
 
 ## What's still open
 - [x] **Club name** — Data Book Club

@@ -40,12 +40,15 @@ Station Morges.
 **The next book:** *Data Inspired* by Sebastian Wernicke
 — https://www.datainspired.org/
 
+Wernicke's premise, in his own words: "Data-driven organizations optimize what
+exists. Data-inspired organizations discover what's possible."
+
 I had luck tracking it down in Switzerland at Orell Füssli and Ex Libris:
 
 - https://www.orellfuessli.ch/shop/home/artikeldetails/A1076933738
 - https://www.exlibris.ch/fr/livres/livres-anglais/sebastian-wernicke/data-inspired/id/9781647127183/
 
-Add it to your calendar: [calendar link above]
+Add it to your calendar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+%E2%80%94+Session+2%3A+Data+Inspired&dates=20261125T193000%2F20261125T213000&ctz=Europe%2FZurich&location=Central+Station%2C+Promenade+de+Castellane+13%2C+1110+Morges&details=Data+Book+Club%2C+session+2+%E2%80%94+Data+Inspired+by+Sebastian+Wernicke.%0A%0ANo+pressure+to+have+finished+every+chapter.%0A%0Ahttps%3A%2F%2Fjooolia.github.io%2Fdata-book-club%2F
 
 We had some other runners-up that I'll keep track of for future sessions:
 
@@ -63,22 +66,25 @@ Julia
 
 ## LinkedIn post 1 — the recap
 
-A quick recap of our first Data Book Club evening, and a thank you to everyone
-who came.
+**Alternative opener:** to lead with the number instead of the reflection, swap
+the first paragraph for a standalone "Group verdict: 3.5 out of 5." and move the
+"debate ideas" paragraph down to just above the drinks line.
 
-Last Wednesday, 16 September, the inaugural Data Book Club was held in Morges.
-We were five, and we discussed The Age of Extraction by Tim Wu.
+---
+
+It has become a bit rare, I find, to debate ideas just to debate. An
+intellectual muscle that needs some flexing.
+
+Last Wednesday five of us met at Central Station Morges for the first Data Book
+Club, to talk about The Age of Extraction by Tim Wu.
 
 Group verdict: 3.5 out of 5. We converged on the ideas and information being
 original and interesting — but while the book seemed to promise solutions,
 these weren't well developed, and were fairly cautiously framed. We didn't all
 share the same views, and that made for a nice discussion.
 
-I have to say that personally it has become a bit rare to debate ideas just to
-debate. An intellectual muscle that needs some flexing.
-
-Warm and cool drinks at Central Station Morges, right across from the train
-station. We'll be back — and yes, people can join us.
+Warm and cool drinks, right across from the train station. We'll be back — and
+yes, people can join us. Thank you to everyone who came.
 
 If this sounds of interest, please feel free to join the mailing list to get
 updates: https://jooolia.github.io/data-book-club/
@@ -94,6 +100,9 @@ Station Morges.
 
 We chose our next book together on the night: Data Inspired by Sebastian
 Wernicke. https://www.datainspired.org/
+
+His premise, in his own words: "Data-driven organizations optimize what exists.
+Data-inspired organizations discover what's possible."
 
 It's available in Switzerland from Orell Füssli and Ex Libris, so there's
 plenty of time to get hold of a copy before November.
