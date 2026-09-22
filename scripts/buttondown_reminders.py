@@ -1,9 +1,18 @@
 #!/usr/bin/env python3
 """Draft, test-send and schedule the session reminder emails in Buttondown.
 
-Copy lives in templates/session-1-reminders.md — that file is the source of
-truth. This script parses it, so to change wording you edit the markdown and
-re-run.
+Copy lives in templates/session-<n>-reminders.md — that file is the source of
+truth, for both the wording AND the send times. To change either, edit the
+markdown and re-run. Each reminder needs a heading and a machine-readable send
+line:
+
+    ## Reminder 1 — Saturday 21 November, 09:00 (4 days before)
+
+    **Send:** 2026-11-21 09:00 Europe/Zurich
+
+Defaults to the highest-numbered session template it finds; pass --session N to
+pick another. Drafted email ids are tracked per session in
+.buttondown-emails-s<n>.json, so sessions never clobber each other.
 
 Typical flow:
     export BUTTONDOWN_API_KEY=...
@@ -28,15 +37,29 @@ from zoneinfo import ZoneInfo
 
 API = "https://api.buttondown.com/v1"
 ROOT = Path(__file__).resolve().parent.parent
-TEMPLATE = ROOT / "templates" / "session-1-reminders.md"
-STATE = ROOT / ".buttondown-emails.json"
-TZ = ZoneInfo("Europe/Zurich")
+TEMPLATES = ROOT / "templates"
 
-# Local send times; converted to UTC for the API.
-SEND_TIMES = {
-    "Reminder 1": datetime(2026, 9, 12, 9, 0, tzinfo=TZ),
-    "Reminder 2": datetime(2026, 9, 15, 18, 0, tzinfo=TZ),
-}
+# Set by main() from --session (default: the highest-numbered template).
+TEMPLATE = None
+STATE = None
+
+
+def pick_session(explicit=None):
+    """Resolve --session N, or fall back to the highest-numbered template."""
+    global TEMPLATE, STATE
+    found = {}
+    for path in TEMPLATES.glob("session-*-reminders.md"):
+        m = re.fullmatch(r"session-(\d+)-reminders", path.stem)
+        if m:
+            found[int(m.group(1))] = path
+    if not found:
+        sys.exit(f"No session-<n>-reminders.md in {TEMPLATES}")
+    n = explicit if explicit is not None else max(found)
+    if n not in found:
+        sys.exit(f"No template for session {n}. Have: {sorted(found)}")
+    TEMPLATE = found[n]
+    STATE = ROOT / f".buttondown-emails-s{n}.json"
+    return n
 
 
 def api(method, path, payload=None):
@@ -61,8 +84,17 @@ def api(method, path, payload=None):
         sys.exit(f"{method} {path} failed: HTTP {e.code}\n{e.read().decode()}")
 
 
+def parse_send_time(block, name):
+    """Read the '**Send:** 2026-11-21 09:00 Europe/Zurich' line for one reminder."""
+    m = re.search(r"^\*\*Send:\*\* (\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}) (\S+)$", block, re.M)
+    if not m:
+        sys.exit(f"No '**Send:** YYYY-MM-DD HH:MM Zone' line found for {name}")
+    date, time, zone = m.groups()
+    return datetime.fromisoformat(f"{date}T{time}").replace(tzinfo=ZoneInfo(zone))
+
+
 def parse_template():
-    """Pull the calendar URL and each reminder's subject + body out of the markdown."""
+    """Pull the calendar URL and each reminder's subject, body and send time out of the markdown."""
     text = TEMPLATE.read_text()
 
     cal = re.search(r"^(https://calendar\.google\.com/\S+)$", text, re.M)
@@ -71,20 +103,30 @@ def parse_template():
     emails = []
     # Each reminder runs from its "## Reminder N — ..." heading to the next "---\n\n## " or EOF.
     for block in re.split(r"^## (?=Reminder )", text, flags=re.M)[1:]:
+        # A reminder ends at the next heading of any kind — the file may also
+        # hold LinkedIn sections, which must never leak into an email body.
+        block = re.split(r"^## ", block, flags=re.M)[0]
         name = block.split("\n", 1)[0].split("—")[0].strip()
         subject = re.search(r"^\*\*Subject:\*\* (.+)$", block, re.M)
         if not subject:
             sys.exit(f"No subject line found for {name}")
         # Body: everything after the subject line, minus the trailing footer separator.
         body = block.split(subject.group(0), 1)[1]
-        body = re.split(r"^---\s*$", body, flags=re.M)
-        # keep the intro paragraphs + the unsubscribe footer, drop section separators
-        body = (body[0].strip() + "\n\n---\n" + body[1].strip()) if len(body) > 1 else body[0].strip()
+        parts = [b.strip() for b in re.split(r"^---\s*$", body, flags=re.M)]
+        # Keep the email itself, plus a hand-written unsubscribe footer if there
+        # is one. Buttondown appends its own footer, so absence is fine.
+        footer = next((b for b in parts[1:] if b.startswith("You're receiving")), "")
+        body = parts[0] + ("\n\n---\n" + footer if footer else "")
         body = body.replace("[link above]", f"[Add to Google Calendar]({cal_url})")
-        emails.append({"name": name, "subject": subject.group(1).strip(), "body": body})
+        emails.append({
+            "name": name,
+            "subject": subject.group(1).strip(),
+            "body": body,
+            "when": parse_send_time(block, name),
+        })
 
-    if len(emails) != 2:
-        sys.exit(f"Expected 2 reminders in the template, parsed {len(emails)}")
+    if not emails:
+        sys.exit(f"No '## Reminder N' sections found in {TEMPLATE.name}")
     return emails
 
 
@@ -98,7 +140,7 @@ def save_state(state):
 
 def cmd_show():
     for e in parse_template():
-        when = SEND_TIMES[e["name"]]
+        when = e["when"]
         print("=" * 70)
         print(f"{e['name']}  →  {when:%a %d %B %Y, %H:%M} {when.tzname()}"
               f"  ({when.astimezone(ZoneInfo('UTC')):%Y-%m-%dT%H:%M:%SZ})")
@@ -137,13 +179,17 @@ def cmd_schedule():
     state = load_state()
     if not state:
         sys.exit("No drafts yet. Run `draft` first.")
+    times = {e["name"]: e["when"] for e in parse_template()}
     for name, email_id in state.items():
-        utc = SEND_TIMES[name].astimezone(ZoneInfo("UTC"))
+        if name not in times:
+            print(f"{name}: no longer in the template — skipping")
+            continue
+        utc = times[name].astimezone(ZoneInfo("UTC"))
         api("PATCH", f"/emails/{email_id}", {
             "status": "scheduled",
             "publish_date": f"{utc:%Y-%m-%dT%H:%M:%SZ}",
         })
-        print(f"{name}: scheduled for {SEND_TIMES[name]:%a %d %B, %H:%M %Z} ({utc:%Y-%m-%dT%H:%M:%SZ})")
+        print(f"{name}: scheduled for {times[name]:%a %d %B, %H:%M %Z} ({utc:%Y-%m-%dT%H:%M:%SZ})")
 
 
 def cmd_status():
@@ -158,7 +204,20 @@ def cmd_status():
 
 
 if __name__ == "__main__":
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "show"
+    args = sys.argv[1:]
+    session = None
+    if "--session" in args:
+        i = args.index("--session")
+        try:
+            session = int(args[i + 1])
+        except (IndexError, ValueError):
+            sys.exit("Usage: --session N")
+        del args[i:i + 2]
+    n = pick_session(session)
+    print(f"[session {n} — {TEMPLATE.name}]\n", file=sys.stderr)
+
+    cmd = args[0] if args else "show"
+    sys.argv = ["buttondown_reminders.py"] + args
     if cmd == "show":
         cmd_show()
     elif cmd == "draft":

@@ -12,7 +12,7 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+
 
 ## Buttondown email
 
-**Subject:** Session 1 recap, and the book for 25 November
+**Subject:** Session 1 recap, our next book and meeting again on November 25th 
 
 Hi,
 
@@ -31,7 +31,7 @@ discussion.
 I have to say that personally it has become a bit rare to debate ideas just to
 debate. An intellectual muscle that needs some flexing.
 
-We enjoyed warm and cool drinks during our discussion at Central Station Morges,
+We enjoyed hot and cold drinks during our discussion at Central Station Morges,
 right across from the train station.
 
 **Next time:** we will meet again, on Wednesday 25 November at 19:30, at Central
@@ -83,8 +83,8 @@ original and interesting — but while the book seemed to promise solutions,
 these weren't well developed, and were fairly cautiously framed. We didn't all
 share the same views, and that made for a nice discussion.
 
-Warm and cool drinks, right across from the train station. We'll be back — and
-yes, people can join us. Thank you to everyone who came.
+We discussed it over hot and cold drinks, right across from the train station.
+We'll be back — and yes, people can join us. Thank you to everyone who came.
 
 If this sounds of interest, please feel free to join the mailing list to get
 updates: https://jooolia.github.io/data-book-club/

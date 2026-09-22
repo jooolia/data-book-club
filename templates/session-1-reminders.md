@@ -12,6 +12,8 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+
 
 ## Reminder 1 — Saturday 12 September, 09:00 (4 days before)
 
+**Send:** 2026-09-12 09:00 Europe/Zurich
+
 Doubles as the catch-up for anyone who subscribed after the announcement went out.
 
 **Subject:** Next Wednesday: Data Book Club, session 1
@@ -45,6 +47,8 @@ You're receiving this because you subscribed at https://jooolia.github.io/data-b
 ---
 
 ## Reminder 2 — Tuesday 15 September, 18:00 (evening before)
+
+**Send:** 2026-09-15 18:00 Europe/Zurich
 
 Short on purpose. Practical details only, no re-pitching.
 
