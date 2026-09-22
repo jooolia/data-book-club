@@ -6,7 +6,7 @@ truth, for both the wording AND the send times. To change either, edit the
 markdown and re-run. Each reminder needs a heading and a machine-readable send
 line:
 
-    ## Reminder 1 — Saturday 21 November, 09:00 (4 days before)
+    ## Reminder 1: Saturday 21 November, 09:00 (4 days before)
 
     **Send:** 2026-11-21 09:00 Europe/Zurich
 
@@ -106,7 +106,13 @@ def parse_template():
         # A reminder ends at the next heading of any kind — the file may also
         # hold LinkedIn sections, which must never leak into an email body.
         block = re.split(r"^## ", block, flags=re.M)[0]
-        name = block.split("\n", 1)[0].split("—")[0].strip()
+        # Name is "Reminder N"; the rest of the heading is human-readable and
+        # free-form, so don't depend on its punctuation.
+        heading = block.split("\n", 1)[0]
+        m = re.match(r"Reminder \d+", heading)
+        if not m:
+            sys.exit(f"Can't read a reminder number from heading: {heading!r}")
+        name = m.group(0)
         subject = re.search(r"^\*\*Subject:\*\* (.+)$", block, re.M)
         if not subject:
             sys.exit(f"No subject line found for {name}")
