@@ -26,25 +26,13 @@ Not forgotten:
 - [ ] Reserve tables at Central Station for 24 Feb
 - [ ] Bookseller links for *Invisible Women* (placeholders below)
 
-If you schedule these by hand in Buttondown like last time, there's nothing more
-to do. If you'd rather use the script, this file is now the default (it picks
-the highest-numbered session), and it parses as it stands:
-
-```
-export BUTTONDOWN_API_KEY=...
-python3 scripts/buttondown_reminders.py show      # parse + preview, no API calls
-python3 scripts/buttondown_reminders.py draft
-python3 scripts/buttondown_reminders.py test j.gustavsen@gmail.com
-python3 scripts/buttondown_reminders.py schedule
-```
-
-LinkedIn has no scheduling in the script, so post those by hand, or use LinkedIn's own scheduler on the Page.
+Emails scheduled by hand in Buttondown; LinkedIn posts by hand or with LinkedIn's scheduler on the Page.
 
 ---
 
 ## Reminder 1: Wednesday 27 January, 09:00 (4 weeks before)
 
-**Send:** 2027-01-27 09:00 Europe/Zurich
+**Send at:** 2027-01-27 09:00 Europe/Zurich
 
 Early on purpose, same idea as session 2: enough time to order the book and read it. It's a longer book than *Data Inspired*, so you could bring this forward to mid-January. It also works as the catch-up for anyone who subscribed after the December recap.
 
@@ -72,7 +60,7 @@ Julia
 
 ## Reminder 2: Thursday 18 February, 09:00 (6 days before)
 
-**Send:** 2027-02-18 09:00 Europe/Zurich
+**Send at:** 2027-02-18 09:00 Europe/Zurich
 
 **Subject:** Next Wednesday: Data Book Club, session 3
 
@@ -97,7 +85,7 @@ Julia
 
 ## Reminder 3: Tuesday 23 February, 18:00 (evening before)
 
-**Send:** 2027-02-23 18:00 Europe/Zurich
+**Send at:** 2027-02-23 18:00 Europe/Zurich
 
 Short on purpose. Practical details only, no re-pitching.
 

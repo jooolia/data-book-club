@@ -44,8 +44,11 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - [x] Pick first book and first date (these two decisions make it real)
 - [x] Build email list
 - [x] Confirm the session 3 date (24 February 2027)
-- [ ] Send session 1 recap + session 2 announcement (`templates/session-1-recap.md`)
-- [ ] Schedule session 2 reminder emails with `scripts/buttondown_reminders.py`
+- [x] Send session 1 recap + session 2 announcement (`templates/session-1-recap.md`)
+- [x] Session 2 reminder emails (scheduled by hand in Buttondown)
+- [ ] Send session 2 recap + session 3 announcement (`templates/session-2-recap.md`)
+- [ ] Schedule session 3 reminders by hand (`templates/session-3-reminders.md`)
+- [ ] Reserve tables at Central Station for 24 February 2027
 - [x] Push this repo to GitHub and enable GitHub Pages — https://jooolia.github.io/data-book-club/
 - [x] Create LinkedIn Page (organization page) for the club — https://www.linkedin.com/company/data-book-club/
 
