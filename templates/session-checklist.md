@@ -10,9 +10,8 @@
 - [ ] Ask Claude to draft announcement email — provide date, time, venue, and Claude will generate the add-to-calendar link (Google Calendar URL, no public calendar needed)
 - [ ] Send announcement in Buttondown (~3 weeks before, includes calendar link)
 - [ ] Note: Buttondown automations require a paid plan, so the welcome email does NOT go out on its own. After any burst of new subscribers, manually send them the welcome + current announcement (filter by join date in Buttondown).
-- [ ] Schedule reminder emails — copy in `templates/session-<n>-reminders.md`, scheduled with
-      `scripts/buttondown_reminders.py` (show → draft → test → schedule). One 4 days before,
-      one the evening before.
+- [ ] Schedule reminder emails by hand in Buttondown — copy in `templates/session-<n>-reminders.md`.
+      One ~4 weeks before (get the book), one the week before, one the evening before.
 - [ ] Update landing page with date (ask Claude, then push to GitHub)
 - [ ] Post on LinkedIn Page — short teaser: book title, rough date, one sentence on why it's worth reading. Link to landing page. ("We're reading X next month in Morges — subscribe to join →")
 - [ ] Post in relevant WhatsApp groups — introduce the club first, then the mailing list link; stagger across groups over a few days
