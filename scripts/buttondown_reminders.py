@@ -62,10 +62,21 @@ def pick_session(explicit=None):
     return n
 
 
-def api(method, path, payload=None):
-    key = os.environ.get("BUTTONDOWN_API_KEY")
+def api_key():
+    """From $BUTTONDOWN_API_KEY, or a gitignored .buttondown-key file in the repo."""
+    key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
     if not key:
-        sys.exit("BUTTONDOWN_API_KEY is not set. Export it and re-run.")
+        keyfile = ROOT / ".buttondown-key"
+        if keyfile.exists():
+            key = keyfile.read_text().strip()
+    if not key:
+        sys.exit("No API key. Either export BUTTONDOWN_API_KEY, or put the key in "
+                 f"{ROOT / '.buttondown-key'} (gitignored).")
+    return key
+
+
+def api(method, path, payload=None):
+    key = api_key()
     req = urllib.request.Request(
         f"{API}{path}",
         method=method,

@@ -118,6 +118,36 @@
     .next-session .where { color: var(--ink-soft); }
     .next-session .tbc { color: var(--muted); font-style: italic; }
 
+    /* What we've read */
+    .read-list { margin-top: 0.25rem; }
+    .read-item {
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    .read-item:first-child { padding-top: 0.25rem; }
+    .read-item:last-child { border-bottom: none; }
+    .read-item .meta {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    .read-item .session-book { font-size: 1.1rem; margin-bottom: 0.6rem; }
+    .read-item p { font-size: 0.98rem; margin-bottom: 0.6rem; }
+    .read-item .verdict {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      margin-bottom: 0.5rem;
+    }
+    .read-item .verdict strong { font-weight: 600; color: var(--ink); }
+    .read-item .takeaway {
+      border-left: 2px solid var(--rule);
+      padding-left: 0.9rem;
+      color: var(--ink-soft);
+      font-style: italic;
+    }
+
     a {
       color: var(--ink);
       text-decoration: underline;
@@ -204,11 +234,11 @@
   <section>
     <h2>Next session</h2>
     <p class="session-book">
-      <a href="https://www.datainspired.org/" class="book-title">Data Inspired</a>
-      <span class="author">by Sebastian Wernicke</span>
+      <span class="book-title">Invisible Women</span>
+      <span class="author">by Caroline Criado Perez</span>
     </p>
     <p class="next-session">
-      <span class="date">Wednesday 25 November 2026</span>
+      <span class="date">Wednesday 24 February 2027</span>
       <span class="sep">·</span>
       <span>19:30</span>
       <span class="sep">·</span>
@@ -216,25 +246,53 @@
     </p>
     <p class="detail">
       Promenade de Castellane 13, 1110 Morges, just across from the station.
-      We'll be the tables with copies of the book out on them. Available in
-      Switzerland from
-      <a href="https://www.orellfuessli.ch/shop/home/artikeldetails/A1076933738">Orell Füssli</a>
-      and
-      <a href="https://www.exlibris.ch/fr/livres/livres-anglais/sebastian-wernicke/data-inspired/id/9781647127183/">Ex Libris</a>.
+      We'll be the tables with copies of the book out on them.
+      <!-- TODO: add Swiss bookseller links for Invisible Women once checked -->
     </p>
   </section>
 
-  <h2>Upcoming sessions</h2>
-  <ul>
-    <li class="detail">January 2027 · 19:30 · date and book decided at the November session</li>
-  </ul>
+  <!--
+    What we've read. Newest first. One .read-item per session.
+    The text is lifted from the recap emails, so it stays in our words.
+    .verdict is optional: leave it out when we didn't score the book.
+  -->
+  <h2>What we've read</h2>
+  <div class="read-list">
 
-  <h2>Past sessions</h2>
-  <ul>
-    <li class="detail">
-      16 September 2026 · <span class="book-title">The Age of Extraction</span> by Tim Wu
-    </li>
-  </ul>
+    <article class="read-item">
+      <p class="meta">Session 2 · 25 November 2026 · 3 of us</p>
+      <p class="session-book">
+        <a href="https://www.datainspired.org/" class="book-title">Data Inspired</a>
+        <span class="author">by Sebastian Wernicke</span>
+      </p>
+      <p>
+        Real insights, buried in a book that felt longer than it needed to be:
+        we dug to get to the gold. We wished Wernicke had put more of his own
+        experience on the page. The standout was a workshop anecdote about
+        "fixing" an elevator queue that turns out not to be an optimization
+        problem at all.
+      </p>
+      <p class="takeaway">
+        The idea we took away: keep steering metrics and success metrics separate.
+      </p>
+    </article>
+
+    <article class="read-item">
+      <p class="meta">Session 1 · 16 September 2026 · 5 of us</p>
+      <p class="session-book">
+        <span class="book-title">The Age of Extraction</span>
+        <span class="author">by Tim Wu</span>
+      </p>
+      <p class="verdict"><strong>3.5 / 5</strong> · average of our votes</p>
+      <p>
+        The ideas and information were original and interesting, but while the
+        book seemed to promise solutions, these were not well developed and were
+        fairly cautiously framed. We didn't all share the same views, and that
+        made for a nice discussion.
+      </p>
+    </article>
+
+  </div>
 
   <h2>Format</h2>
   <ul>
@@ -245,9 +303,19 @@
     <li class="detail">Language: English</li>
   </ul>
 
+  <h2>Maybe next</h2>
+  <ul>
+    <li class="detail"><span class="book-title">Weapons of Math Destruction</span> by Cathy O'Neil</li>
+    <li class="detail"><span class="book-title">The Alignment Problem</span> by Brian Christian</li>
+    <li class="detail"><span class="book-title">Data Empire</span> by Roopika Risam</li>
+    <li class="detail"><span class="book-title">Noise</span> by Kahneman, Sibony and Sunstein</li>
+    <li class="detail"><span class="book-title">Atlas of AI</span> by Kate Crawford</li>
+    <li class="detail"><span class="book-title">The Intelligence Trap</span> by David Robson</li>
+  </ul>
+
   <h2>Interested?</h2>
   <p>
-    Everyone's welcome, just turn up on the 25th. Subscribe below and you'll get
+    Everyone's welcome, just turn up on the 24th. Subscribe below and you'll get
     a reminder before the session and the details for the ones after it.
   </p>
   <form

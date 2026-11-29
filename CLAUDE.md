@@ -17,9 +17,8 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - Communication: email list for members
 - **Session dates, 19:30, Central Station Morges:**
   - Session 1: Wednesday 16 September 2026 — *The Age of Extraction* (held, 5 people, 3.5/5)
-  - Session 2: Wednesday 25 November 2026 — *Data Inspired*, Sebastian Wernicke (moved from 18 Nov, agreed at session 1)
-  - Session 3: January 2027 — date and book decided at session 2 in November
-    (the old "Wednesday 14 January 2027" is a Thursday; 13 January is the Wednesday)
+  - Session 2: Wednesday 25 November 2026 — *Data Inspired*, Sebastian Wernicke (held, 3 people, no score)
+  - Session 3: Wednesday 24 February 2027 — *Invisible Women*, Caroline Criado Perez (agreed at session 2)
 
 ## What's still open
 - [x] **Club name** — Data Book Club
@@ -31,7 +30,8 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 
 ## Book shortlist
 - *The Age of Extraction* — read at session 1
-- *Invisible Women* — Caroline Criado Perez
+- *Data Inspired* — read at session 2
+- *Invisible Women* — Caroline Criado Perez — reading for session 3
 - *Weapons of Math Destruction* — Cathy O'Neil
 - *Noise* — Kahneman et al
 - *Atlas of AI* — Kate Crawford
@@ -43,7 +43,7 @@ A small, quarterly book club in Morges focused on data, devops, and AI in societ
 - [x] Identify first 3 people to invite
 - [x] Pick first book and first date (these two decisions make it real)
 - [x] Build email list
-- [ ] Confirm the January 2027 date
+- [x] Confirm the session 3 date (24 February 2027)
 - [ ] Send session 1 recap + session 2 announcement (`templates/session-1-recap.md`)
 - [ ] Schedule session 2 reminder emails with `scripts/buttondown_reminders.py`
 - [x] Push this repo to GitHub and enable GitHub Pages — https://jooolia.github.io/data-book-club/

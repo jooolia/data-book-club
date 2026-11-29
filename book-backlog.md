@@ -4,13 +4,14 @@ Ideas for future sessions — bring to the group if no one has a suggestion.
 
 ## Chosen
 - *Data Inspired* — Sebastian Wernicke. Session 2, 25 November 2026. https://www.datainspired.org/
+- *Invisible Women* — Caroline Criado Perez. Session 3, 24 February 2027.
 
 ## Runners-up from session 1
+- *Weapons of Math Destruction* — Cathy O'Neil
 - *The Alignment Problem* — Brian Christian
 - *Data Empire: The Power of Information to Organize, Control, and Dominate* — Roopika Risam
 
 ## Shortlist
-- *Invisible Women* — Caroline Criado Perez. Data bias against women, personally relevant, very discussable.
 - *Weapons of Math Destruction* — Cathy O'Neil. Algorithms causing harm, clear argument, accessible.
 - *Atlas of AI* — Kate Crawford. Power and politics behind AI. More challenging but rich.
 - *Noise* — Kahneman, Sunstein & Sibony. Why human judgment is inconsistent. Great for data people.

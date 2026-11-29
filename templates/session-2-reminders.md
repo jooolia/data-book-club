@@ -10,17 +10,18 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+
 
 ## Schedule at a glance
 
-| When | Channel | What |
-|---|---|---|
-| Wed 23 Sep, 09:00 | Buttondown | Recap + announcement (`session-1-recap.md`) |
-| Wed 23 Sep | LinkedIn | Recap post (`session-1-recap.md`, post 1) |
-| Fri 25 Sep | LinkedIn | Next-book post (`session-1-recap.md`, post 2) |
-| **Sat 31 Oct, 09:00** | **Buttondown** | **Reminder 1: time to get the book (25 days out)** |
-| Wed 4 Nov | LinkedIn | Post A: three weeks out |
-| **Sat 21 Nov, 09:00** | **Buttondown** | **Reminder 2: next Wednesday (4 days out)** |
-| Wed 18 Nov | LinkedIn | Post B: one week to go |
-| **Tue 24 Nov, 18:00** | **Buttondown** | **Reminder 3: tomorrow** |
-| Wed 25 Nov, 08:00 | LinkedIn | Post C: tonight |
+| When | Channel | What | Done|
+|---|---|---|---|
+| Wed 23 Sep, 09:00 | Buttondown | Recap + announcement (`session-1-recap.md`) | yes|
+| Wed 23 Sep | LinkedIn | Recap post (`session-1-recap.md`, post 1) | yes|
+| Fri 25 Sep | LinkedIn | Next-book post (`session-1-recap.md`, post 2) | scheduled|
+
+| **Oct 20th , 09:00** | **Buttondown** | **Reminder 1: time to get the book (25 days out)** | scheduled|
+| Wed 4 Nov | LinkedIn | Post A: three weeks out | |
+| **Sat 21 Nov, 09:00** | **Buttondown** | **Reminder 2: next Wednesday (4 days out)** | scheduled|
+| Wed 18 Nov | LinkedIn | Post B: one week to go || 
+| **Tue 24 Nov, 18:00** | **Buttondown** | **Reminder 3: tomorrow** | scheduled |
+| Wed 25 Nov, 08:00 | LinkedIn | Post C: tonight ||
 
 The three Buttondown reminders can all be drafted and scheduled now:
 
@@ -36,9 +37,9 @@ LinkedIn has no scheduling in the script, so post those by hand, or use LinkedIn
 
 ---
 
-## Reminder 1: Saturday 31 October, 09:00 (25 days before)
+## Reminder 1: 20 October, 09:00 (25 days before)
 
-**Send:** 2026-10-31 09:00 Europe/Zurich
+**Send:** 2026-10-20 09:00 Europe/Zurich
 
 Early on purpose: enough runway to order the book and actually read it. Doubles as the catch-up for anyone who subscribed after the September recap.
 
@@ -69,9 +70,9 @@ Julia
 
 ---
 
-## Reminder 2: Saturday 21 November, 09:00 (4 days before)
+## Reminder 2:  19 November, 09:00 (6 days before)
 
-**Send:** 2026-11-21 09:00 Europe/Zurich
+**Send:** 2026-11-19 19:30 Europe/Zurich
 
 Same slot that worked for session 1.
 
@@ -89,7 +90,7 @@ Location: Central Station, Promenade de Castellane 13, 1110 Morges
 
 If you haven't got far in the book, that's genuinely fine. Come with whatever you got. Half a book is plenty to have opinions about, and the conversation is the point.
 
-Last time we were five and the disagreements were the best part, so bring the bits you didn't buy.
+Last time we were five and the diverse views were super interesting, so bring the bits you didn't buy.
 
 We'll also pick the January book, and the January date, together on the night, so bring suggestions.
 
@@ -120,13 +121,13 @@ Julia
 
 ---
 
-## LinkedIn post A: three weeks out
+## LinkedIn post A: Four weeks out
 
-**Post:** Wednesday 4 November, ~08:30
+**Post:** Wednesday 27 October , ~08:30
 
 ---
 
-Three weeks until the next Data Book Club in Morges, which is about the right amount of time to get through a book.
+Four weeks until the next Data Book Club in Morges, which is about the right amount of time to get through a book.
 
 We're reading Data Inspired by Sebastian Wernicke. His premise, in his own words: "Data-driven organizations optimize what exists. Data-inspired organizations discover what's possible."
 
