@@ -55,6 +55,13 @@
       padding-bottom: 1.5rem;
     }
 
+    header.brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    header.brand .mark { flex: none; }
+
     h1 {
       font-size: clamp(1.6rem, 4vw + 0.5rem, 2rem);
       font-weight: normal;
@@ -223,7 +230,20 @@
 </head>
 <body>
 
-  <header>
+  <header class="brand">
+    <svg class="mark" viewBox="0 0 80 56" width="64" height="45" aria-hidden="true">
+      <path d="M 4 14 L 38 10 L 40 12 L 42 10 L 76 14 L 76 50 L 42 46 L 40 48 L 38 46 L 4 50 Z"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="40" y1="12" x2="40" y2="48" stroke="#1a1a1a" stroke-width="1.2"/>
+      <rect x="11" y="36" width="4" height="8" fill="#1a1a1a"/>
+      <rect x="18" y="30" width="4" height="14" fill="#1a1a1a"/>
+      <rect x="25" y="24" width="4" height="20" fill="#7a4a2b"/>
+      <rect x="32" y="32" width="4" height="12" fill="#1a1a1a"/>
+      <rect x="46" y="28" width="4" height="16" fill="#1a1a1a"/>
+      <rect x="53" y="22" width="4" height="22" fill="#7a4a2b"/>
+      <rect x="60" y="30" width="4" height="14" fill="#1a1a1a"/>
+      <rect x="67" y="34" width="4" height="10" fill="#1a1a1a"/>
+    </svg>
     <h1>
       Data Book Club
       <span>Morges, Switzerland · every two months</span>
