@@ -16,6 +16,12 @@
   <meta property="og:title" content="Data Book Club, Morges" />
   <meta property="og:description" content="A small book club for people interested in data, tech, and AI. One book every two months in Morges, Switzerland." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jooolia.github.io/data-book-club/" />
+  <meta property="og:image" content="https://jooolia.github.io/data-book-club/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Data Book Club, Morges, est. 2026: a shelf of books drawn as a bar chart" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -117,6 +123,9 @@
     .next-session .sep { color: var(--muted); margin: 0 0.4rem; }
     .next-session .where { color: var(--ink-soft); }
     .next-session .tbc { color: var(--muted); font-style: italic; }
+    .next-session { margin-bottom: 0.25rem; }
+    .where-line { margin-bottom: 1rem; }
+    .where-line .where-note { font-size: 0.85rem; color: var(--muted); }
 
     /* What we've read */
     .read-list { margin-top: 0.25rem; }
@@ -241,14 +250,13 @@
       <span class="date">Wednesday 24 February 2027</span>
       <span class="sep">·</span>
       <span>19:30</span>
-      <span class="sep">·</span>
-      <span class="where"><a href="https://www.centralstationmorges.ch/">Central Station</a>, Morges</span>
     </p>
-    <p class="detail">
-      Promenade de Castellane 13, 1110 Morges, just across from the station.
-      We'll be the tables with copies of the book out on them.
-      <!-- TODO: add Swiss bookseller links for Invisible Women once checked -->
+    <p class="next-session where-line">
+      <span class="where"><a href="https://www.centralstationmorges.ch/">Central Station</a>,
+      Promenade de Castellane 13, Morges</span><br>
+      <span class="where-note">Right across from the train station. Look for the tables with copies of the book on them.</span>
     </p>
+    <!-- TODO: add Swiss bookseller links for Invisible Women once checked -->
   </section>
 
   <!--
@@ -266,11 +274,11 @@
         <span class="author">by Sebastian Wernicke</span>
       </p>
       <p>
-        Real insights, buried in a book that felt longer than it needed to be:
-        we dug to get to the gold. We wished Wernicke had put more of his own
-        experience on the page. The standout was a workshop anecdote about
-        "fixing" an elevator queue that turns out not to be an optimization
-        problem at all.
+        Overall positive, with some criticisms: real insights, but we had to dig
+        to get to the gold, and we wished Wernicke had put more of his own
+        experience in the book. The standout was a workshop where everyone wanted
+        to collect data to optimize the elevators, before asking what problem
+        they were actually trying to solve.
       </p>
       <p class="takeaway">
         The idea we took away: keep steering metrics and success metrics separate.

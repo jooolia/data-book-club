@@ -32,10 +32,6 @@ Emails scheduled by hand in Buttondown; LinkedIn posts by hand or with LinkedIn'
 
 ## Reminder 1: Wednesday 27 January, 09:00 (4 weeks before)
 
-**Send at:** 2027-01-27 09:00 Europe/Zurich
-
-Early on purpose, same idea as session 2: enough time to order the book and read it. It's a longer book than *Data Inspired*, so you could bring this forward to mid-January. It also works as the catch-up for anyone who subscribed after the December recap.
-
 **Subject:** Time to get the book: Data Book Club, 24 February
 
 Hi,
@@ -74,9 +70,7 @@ Location: Central Station, Promenade de Castellane 13, 1110 Morges
 
 [link above]
 
-If you haven't got far in the book, that's genuinely fine. Come with whatever you got. Half a book is plenty to have opinions about, and the conversation is the point.
-
-We'll also pick the next book together on the night, so bring suggestions.
+If you haven't gotten that far in the book, that's ok. Come with whatever you got. A bit of a book is plenty to have opinions about.
 
 See you Wednesday,
 Julia
@@ -97,8 +91,6 @@ Quick one: Data Book Club is tomorrow evening.
 
 19:30, Central Station, Promenade de Castellane 13, Morges.
 We'll be the tables with copies of Invisible Women out on them so you can find us.
-
-Come as you are, read as much as you read.
 
 See you there,
 Julia
@@ -132,7 +124,7 @@ https://jooolia.github.io/data-book-club/
 
 One week until the Data Book Club meets again: Wednesday 24 February, 19:30, Central Station Morges.
 
-The book is Invisible Women by Caroline Criado Perez. And if you're a chapter or two in rather than finished, come anyway. Half a book is plenty to have opinions about, and the conversation is the point.
+The book is Invisible Women by Caroline Criado Perez. And if you're a chapter or two in rather than finished, come anyway. Half a book is plenty to have opinions about. 
 
 Nothing to sign up for. We'll be the tables with copies of the book out on them.
 https://jooolia.github.io/data-book-club/
@@ -149,9 +141,7 @@ https://jooolia.github.io/data-book-club/
 
 Data Book Club is tonight: 19:30, Central Station Morges, right across from the train station.
 
-Invisible Women by Caroline Criado Perez. Read as much as you read, and turn up anyway.
-
-We'll be the tables with copies of the book out on them. 📚
+Invisible Women by Caroline Criado Perez. Come no matter what you have managed to read. We'll be the tables with copies of the book out on them. 📚
 
 https://jooolia.github.io/data-book-club/
 
