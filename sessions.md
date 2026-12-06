@@ -31,5 +31,5 @@
 - [x] Session 2 reminders scheduled in Buttondown (20 Oct, 21 Nov, 24 Nov) — done by hand, not via the script
 - [ ] LinkedIn posts A/B/C for session 2 (4 Nov, 18 Nov, 25 Nov)
 - [ ] Session 2 recap email + LinkedIn posts 1/2 (`templates/session-2-recap.md`)
-- [ ] Session 3 reminders (27 Jan, 18 Feb, 23 Feb) + LinkedIn A/B/C (`templates/session-3-reminders.md`)
+- [ ] Session 3 reminders (13 Jan, 18 Feb, 23 Feb) + LinkedIn A/B/C (`templates/session-3-reminders.md`)
 - [ ] Outreach: swissdataevents.ch, Ville de Morges, Women in Digital Switzerland

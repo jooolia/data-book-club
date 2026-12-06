@@ -15,8 +15,8 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+
 | Tue 1 Dec, 09:00 | Buttondown | Recap + announcement (`session-2-recap.md`) | |
 | Tue 1 Dec | LinkedIn | Recap post (`session-2-recap.md`, post 1) | |
 | Thu 3 Dec | LinkedIn | Next-book post (`session-2-recap.md`, post 2) | |
-| **Wed 27 Jan, 09:00** | **Buttondown** | **Reminder 1: time to get the book (4 weeks out)** | |
-| Wed 27 Jan | LinkedIn | Post A: four weeks out | |
+| **Wed 13 Jan, 09:00** | **Buttondown** | **Reminder 1: time to get the book (6 weeks out)** | |
+| Wed 13 Jan | LinkedIn | Post A: six weeks out | |
 | Wed 17 Feb | LinkedIn | Post B: one week to go | |
 | **Thu 18 Feb, 09:00** | **Buttondown** | **Reminder 2: next Wednesday (6 days out)** | |
 | **Tue 23 Feb, 18:00** | **Buttondown** | **Reminder 3: tomorrow** | |
@@ -24,13 +24,15 @@ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+
 
 Not forgotten:
 - [ ] Reserve tables at Central Station for 24 Feb
-- [ ] Bookseller links for *Invisible Women* (placeholders below)
+- [ ] January: decide how the next book is chosen (on the night or async vote) and update Reminder 2
 
 Emails scheduled by hand in Buttondown; LinkedIn posts by hand or with LinkedIn's scheduler on the Page.
 
 ---
 
-## Reminder 1: Wednesday 27 January, 09:00 (4 weeks before)
+## Reminder 1: Wednesday 13 January, 09:00 (6 weeks before)
+
+**Send at:** 2027-01-13 09:00 Europe/Zurich
 
 **Subject:** Time to get the book: Data Book Club, 24 February
 
@@ -43,11 +45,11 @@ Date: Wednesday 24 February, 19:30
 Location: Central Station, Promenade de Castellane 13, 1110 Morges
 (right across from the train station: https://www.centralstationmorges.ch/)
 
-[link above]
+[Add it to your calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+Session+3%3A+Invisible+Women&dates=20270224T193000%2F20270224T213000&ctz=Europe%2FZurich&location=Central+Station%2C+Promenade+de+Castellane+13%2C+1110+Morges&details=Data+Book+Club%2C+session+3%3A+Invisible+Women+by+Caroline+Criado+Perez.%0A%0ANo+pressure+to+have+finished+every+chapter.%0A%0Ahttps%3A%2F%2Fjooolia.github.io%2Fdata-book-club%2F)
 
-[Bookseller links: Orell Füssli / Ex Libris, to add]
+More about the book: [Invisible Women](https://carolinecriadoperez.com/book/invisible-women/)
 
-Nothing to sign up for. If you can't make this one, there'll be another one after it.
+Nothing to sign up for.
 
 See you in February,
 Julia
@@ -68,7 +70,7 @@ Book: Invisible Women by Caroline Criado Perez
 Date: Wednesday 24 February, 19:30
 Location: Central Station, Promenade de Castellane 13, 1110 Morges
 
-[link above]
+[Add it to your calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+Session+3%3A+Invisible+Women&dates=20270224T193000%2F20270224T213000&ctz=Europe%2FZurich&location=Central+Station%2C+Promenade+de+Castellane+13%2C+1110+Morges&details=Data+Book+Club%2C+session+3%3A+Invisible+Women+by+Caroline+Criado+Perez.%0A%0ANo+pressure+to+have+finished+every+chapter.%0A%0Ahttps%3A%2F%2Fjooolia.github.io%2Fdata-book-club%2F)
 
 If you haven't gotten that far in the book, that's ok. Come with whatever you got. A bit of a book is plenty to have opinions about.
 
@@ -97,13 +99,13 @@ Julia
 
 ---
 
-## LinkedIn post A: four weeks out
+## LinkedIn post A: six weeks out
 
-**Post:** Wednesday 27 January, ~08:30
+**Post:** Wednesday 13 January, ~08:30
 
 ---
 
-Four weeks until the next Data Book Club in Morges, which is about the right amount of time to get through a book.
+Six weeks until the next Data Book Club in Morges, which is about the right amount of time to get through a book.
 
 We're reading Invisible Women by Caroline Criado Perez.
 

@@ -91,7 +91,7 @@ The Data Book Club meets again on Wednesday 24 February, 19:30, at Central Stati
 
 Our next book is Invisible Women by Caroline Criado Perez. Criado Perez looks at the gender data gap and what happens when the data itself is biased or missing. Perhaps a fitting follow-up after discussing Wernicke's Data Inspired which reminded us about not taking data at face value.
 
-Last time we had a great discussion as a small group, but would also be happy to have some other voices present. If you're around Lac Léman and want to join, mark it on your calendar, and sign up for the mailing list here: https://jooolia.github.io/data-book-club/
+If you're around Lac Léman and want to join, mark it on your calendar, and sign up for the mailing list here: https://jooolia.github.io/data-book-club/
 
 #DataBookClub #Morges #Data
 
