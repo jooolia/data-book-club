@@ -30,30 +30,38 @@ Reminders (3 emails + LinkedIn posts A/B/C) are in `templates/session-3-reminder
 
 Hi all,
 
-Two things: 1) a recap of our discussion on Wednesday and 2) the next book. 
+Two things: 1) our discussion on *Data Inspired* and 2) the next book. 
 
-## Recap: Data Inspired 25.11.2026
-A quick recap of our last Data Book Club, where three of us dug into *Data Inspired* by Sebastian Wernicke.
+## Recap: Data Inspired 25 November 2026
+During our last Data Book Club three of us dug into *Data Inspired* by Sebastian Wernicke.
 
-The verdict was overall positive, but without some criticisms: there were real insights in this book but we had to dig to get to the gold. We wished Wernicke had put more of his own experience in the book. He notes that he can't say much about the companies he worked with, but between describing in full juicy details his consulting contracts and falling back on the usual Netflix and Amazon examples, we thought there was quite a bit of leeway. One standout was a workshop anecdote where participants were tasked with fixing a long queue in front of the elevelators. Everyone wanted to collect data to optimize how elevators served floors, but it turned out not to be an optimization problem at all as there were other factors at play (why did we see the queues? are they for the elevators? ...) and important questions to ask before jumping into the effort of collecting data and using data to "optimize". (what is the question we are looking to solve here?). More of that, please.
+The verdict was overall positive, but not without some criticisms: there were real insights in this book but we had to dig to get to the gold. We wished Wernicke had put more of his own experience in the book. He notes that he can't say much about the companies he worked with, but between describing in full juicy detail his consulting contracts and falling back on the usual Netflix and Amazon examples, we thought there was quite a bit of leeway. 
 
-One big "aha" was his distinction between steering metrics and success metrics, something none of us had heard framed so clearly, and one we'll be carrying into our own work. A sucess metric is how you tell that your actions have worked (e.g. sales) and a steering metric is something that you can watch often and act on. (what is the difference here??? what is a steering metric?). A steering metric was described as something that can help you adapt the company and its functioning (e.g. .....) and a success metric is more something that you mesure afterwards and you are not necessarily adapting based on it as it can encourage strange behaviours...like gaming the metric which might not encourage the right actions...
+One standout was a workshop anecdote where participants were tasked with addressing people's dissatisfaction with elevators in an office building. There were often long queues in front of the elevators. Everyone wanted to collect data to optimize how elevators served floors, but it turned out not necessarily to be an optimization problem at all as there were other factors at play (why did we see the queues? were they for the elevators? what is the real problem? who is dissatisfied?).  More of that, please.  
 
-The data myths were great as well. (Among his myths: #1 data is objective, #2 data leaves no room for interpretation, and #3 data is a source for yes/no answers.) He makes explicit something that stays implicit after years in data: being "data-driven" doesn't mean every decision rests on data alone. Other factors matter, and data isn't objective. It depends on how you collect it, over what period, what filtering you apply, and it always needs interpretation.
+One big "aha" was his distinction between steering metrics and success metrics, something none of us had heard framed so clearly, and one we'll be carrying into our own work. Steering metrics measure the effort, success metrics measure the outcome. You can directly control the first, and it gives you early signals; the second is influenced by factors outside your control and only tells you afterwards whether past actions worked. If your success metric is running a 5k in under 30 minutes, your steering metric would be showing up for your training runs.
 
-We also enjoyed Part 5, the toolbox section, with questions for finding the real problem and advice for working through it. Finally, he reminds us that the hard part of data work is cultural, not technical. We 100% agreed: not new, but good to be reminded.
+The data myths were great as well. He makes explicit something that stays implicit after years in data: being "data-driven" doesn't mean every decision rests on data alone. Among his myths: #1 data is objective, #2 data leaves no room for interpretation, and #3 data is a source for yes/no answers. Other factors matter, and data depends on how you collect it, over what period, what filtering you apply, and it always needs interpretation.
 
-## Next book - Invisible women
+We also enjoyed Part 5, the toolbox section. It has a framework of questions for finding the real problem: what is the problem we want to solve, what is the context, what are the technical constraints or possibilities, and who is going to do what? These are exactly the questions the elevator workshop participants skipped.
 
-**Next book:** we chose *Invisible Women* by Caroline Criado Perez. Criado Perez looks at the gender data gap and what happens when the data itself is biased or missing. Perhaps a fitting follow-up to a book about not taking data at face value, let's see.
+There is also advice for prioritising use cases: group them by "business objects" (products, services, customer processes and internal processes), identify the data "objects" that are related or essential, and then assign priorities to the use cases to be worked on. This workshopping produces a web of different objects, but with a clear way forward for deciding together.
+
+Finally, he reminds us that the hard part of data work is cultural, not technical. We 100% agreed: not new, but good to be reminded.
+
+## Next book: Invisible Women
+
+We chose *[Invisible Women](https://carolinecriadoperez.com/book/invisible-women/)* by Caroline Criado Perez. Criado Perez looks at the gender data gap and what happens when the data itself is biased or missing. Perhaps a fitting follow-up to a book about not taking data at face value, let's see.
 
 We kept our shortlist (see it on the website), and we may try an asynchronous vote for the next book.
 
 We will meet **Wednesday 24 February at 19:30, Central Station, Morges.**
 
-Add it to your calendar: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+Session+3%3A+Invisible+Women&dates=20270224T193000%2F20270224T213000&ctz=Europe%2FZurich&location=Central+Station%2C+Promenade+de+Castellane+13%2C+1110+Morges&details=Data+Book+Club%2C+session+3%3A+Invisible+Women+by+Caroline+Criado+Perez.%0A%0ANo+pressure+to+have+finished+every+chapter.%0A%0Ahttps%3A%2F%2Fjooolia.github.io%2Fdata-book-club%2F
+[Add it to your calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Data+Book+Club+Session+3%3A+Invisible+Women&dates=20270224T193000%2F20270224T213000&ctz=Europe%2FZurich&location=Central+Station%2C+Promenade+de+Castellane+13%2C+1110+Morges&details=Data+Book+Club%2C+session+3%3A+Invisible+Women+by+Caroline+Criado+Perez.%0A%0ANo+pressure+to+have+finished+every+chapter.%0A%0Ahttps%3A%2F%2Fjooolia.github.io%2Fdata-book-club%2F)
 
-Feel free to forward this within your networks. We had a great discussion as a small group, but would also be happy to have some other voices present. Everything is on the website: https://jooolia.github.io/data-book-club/
+Feel free to forward this within your networks. We had a great discussion as a small group, but would also be happy to have some other voices present.
+
+Everything is on the [website](https://jooolia.github.io/data-book-club/).
 
 Hope to see you there,
 Julia
@@ -62,15 +70,20 @@ Julia
 
 ## LinkedIn post 1: the recap
 
-Second meeting of our Data Book Club in Morges on Wednesday. Three of us talked through Data Inspired by Sebastian Wernicke.
+Our Data Book Club met for the second time in Morges in November. Three of us dug into Data Inspired by Sebastian Wernicke.
 
-Honest verdict: a book with great insights that are a bit hidden in the too long text. We'd have loved more of Wernicke's own stories. The best moment is a workshop where everyone rushes to optimize a slow elevator by collecting data, before he shows the real problem wasn't necessarily optimizing how the elevator runs at all. That reframing, "are we even solving the right problem?", was clear and important.
+The verdict was overall positive, but not without some criticisms: there were real insights in this book, but we had to dig to get to the gold. We wished Wernicke had put more of his own experience in the book.
 
-The idea that stuck with all of us: separating steering metrics from success metrics. Simple once you hear it, and genuinely clarifying. The data myths, #1 data is objective, #2 data leaves no room for interpretation, and #3 data is a source for yes/no answers, were well thought-out and good at making explicit what many people working in data implicitly know.   
+One standout was a workshop where participants were tasked with addressing people's dissatisfaction with the elevators in an office building. Everyone wanted to collect data to optimize how the elevators served floors, but it turned out not necessarily to be an optimization problem at all. Why were there queues? Were they even for the elevators? Who is dissatisfied? More of that, please.
+
+The idea that stuck with all of us: steering metrics vs success metrics. Steering metrics measure the effort, success metrics measure the outcome. If your success metric is running a 5k in under 30 minutes, your steering metric is showing up for your training runs.
+
+We had a great discussion as a small group, but would also be happy to have some other voices present.
 
 Next book coming in a couple of days. Mailing list: https://jooolia.github.io/data-book-club/
 
 #DataBookClub #Morges #Data
+
 
 ## LinkedIn post 2: the next book
 
